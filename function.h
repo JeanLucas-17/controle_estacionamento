@@ -31,6 +31,8 @@ typedef struct
     ApontConta ult;
 } ListaDupla;
 
-
+void screen();
+void gotoxy(int x, int y);
+void mainMenu();
 
 #endif
